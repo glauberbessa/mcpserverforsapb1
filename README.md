@@ -78,6 +78,9 @@ Natural language requests such as *"Show me the top 10 customers by balance"* or
 > **Version Requirement:** This MCP server requires **SAP Business One 10.0 FP2608 or higher**. It relies on Service Layer APIs introduced in FP2608 and will not function correctly with earlier versions.
 
 > **MCP Protocol Version:** This sample implements MCP protocol version **2025-11-25**, which is the latest version of the [Model Context Protocol specification](https://modelcontextprotocol.io/specification/2025-11-25) for SAP Business One 10.0 FP2608. MCP clients that connect to this server must also support protocol version `2025-11-25`. As the MCP protocol continue to evolve, this sample will be updated to keep pace with new specification releases.
+
+> **Guia em português (não oficial):** para um passo a passo prático de instalação, validação e uso — incluindo armadilhas encontradas ao rodar o sample e uma comparação com outros projetos MCP para SAP B1 — veja [docs/GUIA-INSTALACAO-E-USO-pt-BR.md](docs/GUIA-INSTALACAO-E-USO-pt-BR.md).
+
 ---
 
 ## Architecture Overview
